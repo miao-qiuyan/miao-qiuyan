@@ -1,5 +1,11 @@
 # 厉俊成 · 作品集
 
+## 硬件产品需求
+
+[头戴式出行辅助设备 · 四页简版 PRD](headset-feedback/headset-prd.pdf)　·　[作品说明](headset-feedback/README.md)
+
+佩戴后听不到提示，使用者怎样知道设备仍在测距？基于已完成的头戴样机，提出自检、故障提示与恢复规则，并列出下一版的验证条件。
+
 ## 业务数据作品
 
 [零售销量预测与分货规则](retail-planning/README.md)　·　[一页业务报告](retail-planning/retail-brief.pdf)　·　[LLM 异常复核示例](retail-planning/agent/README.md)
