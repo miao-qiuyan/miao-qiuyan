@@ -1,0 +1,86 @@
+{
+  "mode": "live_codex_cli",
+  "dataset": "合成的门店周分货样例",
+  "calls": [
+    {
+      "action": "policy",
+      "result": {
+        "min_forecast": 20,
+        "min_coverage_pct": 70,
+        "rules": {
+          "LOW_COVERAGE": "预测量至少 20 件且分货量低于预测量的 70%，复核短缺。",
+          "ZERO_FORECAST": "预测量为 0 且分货量大于 0，复核分货依据。"
+        },
+        "unit": "件/店/SKU/周"
+      }
+    },
+    {
+      "action": "screen",
+      "result": {
+        "scanned": 6,
+        "flagged_ids": [
+          "R01",
+          "R03",
+          "R06"
+        ]
+      }
+    },
+    {
+      "action": "inspect",
+      "result": [
+        {
+          "case_id": "R01",
+          "store": "东站店",
+          "sku": "A17",
+          "forecast": 100,
+          "allocated": 45,
+          "reason": "LOW_COVERAGE"
+        },
+        {
+          "case_id": "R03",
+          "store": "南站店",
+          "sku": "B08",
+          "forecast": 0,
+          "allocated": 8,
+          "reason": "ZERO_FORECAST"
+        },
+        {
+          "case_id": "R06",
+          "store": "西站店",
+          "sku": "B08",
+          "forecast": 75,
+          "allocated": 45,
+          "reason": "LOW_COVERAGE"
+        }
+      ],
+      "ids": [
+        "R01",
+        "R03",
+        "R06"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "case_id": "R01",
+      "forecast": 100,
+      "allocated": 45,
+      "reason": "LOW_COVERAGE",
+      "next_check": "请核实东站店 A17 的门店及仓库可用库存、在途补货数量和预计到货时间，并查明分货仅45件的短缺根因。"
+    },
+    {
+      "case_id": "R03",
+      "forecast": 0,
+      "allocated": 8,
+      "reason": "ZERO_FORECAST",
+      "next_check": "请核实南站店 B08 的门店及仓库可用库存、在途补货数量和预计到货时间，并核对预测为0仍分货8件的业务依据及异常根因。"
+    },
+    {
+      "case_id": "R06",
+      "forecast": 75,
+      "allocated": 45,
+      "reason": "LOW_COVERAGE",
+      "next_check": "请核实西站店 B08 的门店及仓库可用库存、在途补货数量和预计到货时间，并查明分货仅45件的短缺根因。"
+    }
+  ]
+}

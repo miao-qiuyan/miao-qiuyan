@@ -1,0 +1,5 @@
+split,method,absolute_error,units,wape
+test,last_week,5961.0,4805,1.240582726326743
+test,mean_4wk,4870.25,4805,1.0135796045785639
+validation,last_week,2690.0,1683,1.5983363042186571
+validation,mean_4wk,2036.0,1683,1.2097445038621508

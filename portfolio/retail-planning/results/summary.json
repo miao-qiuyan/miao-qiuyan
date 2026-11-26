@@ -1,0 +1,73 @@
+{
+  "source_rows": 541909,
+  "market_count": 4,
+  "markets": [
+    "Belgium",
+    "EIRE",
+    "France",
+    "Germany"
+  ],
+  "sku_count": 10,
+  "skus": [
+    "20726",
+    "21212",
+    "21731",
+    "22326",
+    "22328",
+    "22423",
+    "22551",
+    "22554",
+    "22556",
+    "22629"
+  ],
+  "train_start": "2010-12-06",
+  "validation_start": "2011-09-12",
+  "test_start": "2011-10-10",
+  "last_test_week": "2011-11-28",
+  "test_weeks": 8,
+  "selected_forecast": "mean_4wk",
+  "selected_policy": "training_share",
+  "test_forecast": [
+    {
+      "method": "last_week",
+      "absolute_error": 5961.0,
+      "units": 4805,
+      "wape": 1.240582726326743
+    },
+    {
+      "method": "mean_4wk",
+      "absolute_error": 4870.25,
+      "units": 4805,
+      "wape": 1.0135796045785639
+    }
+  ],
+  "test_policies": [
+    {
+      "policy": "equal",
+      "units": 4805,
+      "supplied": 3548,
+      "fulfilled": 1619,
+      "unfilled": 3186,
+      "leftover": 1929,
+      "fill_rate": 0.3369406867845994
+    },
+    {
+      "policy": "recent_4wk_share",
+      "units": 4805,
+      "supplied": 3548,
+      "fulfilled": 1886,
+      "unfilled": 2919,
+      "leftover": 1662,
+      "fill_rate": 0.39250780437044747
+    },
+    {
+      "policy": "training_share",
+      "units": 4805,
+      "supplied": 3548,
+      "fulfilled": 1949,
+      "unfilled": 2856,
+      "leftover": 1599,
+      "fill_rate": 0.4056191467221644
+    }
+  ]
+}
